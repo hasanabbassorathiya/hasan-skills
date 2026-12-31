@@ -1,3 +1,8 @@
+---
+name: studio-faceless-reel-qa
+description: "QA gate for faceless reels: hook, sync, voice, captions, branding and disclosure."
+---
+
 # Studio Faceless Reel QA
 
 ## Make an explainer, not a poster

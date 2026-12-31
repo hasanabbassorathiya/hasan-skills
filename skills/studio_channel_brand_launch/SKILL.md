@@ -1,3 +1,8 @@
+---
+name: studio-channel-brand-launch
+description: "Launch a channel brand system: one base, one accent per channel, templates and exports."
+---
+
 # Studio Channel Brand Launch
 
 ## Create the account and state its real state

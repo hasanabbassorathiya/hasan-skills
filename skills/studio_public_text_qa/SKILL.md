@@ -1,3 +1,8 @@
+---
+name: studio-public-text-qa
+description: "QA gate for public text: claims, proof, tone, no invented numbers, human voice."
+---
+
 # Studio Public Text QA
 
 ## Scope the gate
