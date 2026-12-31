@@ -1,0 +1,23 @@
+name: studio_channel_brand_launch
+title: Studio Channel Brand Launch
+description: Launch a new Studio channel or account with a Canva brand per channel, Drive as media and bank storage, and honest account state until it can post.
+category: Business
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:84bbb1db-6f14-4b24-909c-fcb860569a3d
+  - message:2242fd8d-5750-4792-ae86-ccc5466ae99a
+  - message:bc880d94-5a2b-4c19-96e0-0e8f854f8614
+  - message:4f19eda2-0156-40bb-a0f1-28ebacb1ee40
+  - message:40c118ec-d569-48e6-9a18-39faf3894131
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In a new Studio channel launch in the window, each channel gets its own Canva brand differentiated by colour on a shared base, media and content bank live in Google Drive, the bio carries no banned tool mention, automation is set up only for what the account state allows, and an appeal pending or login rejected account is reported as not usable instead of live.
+    window_days: 14
+  rationale: On 2026-12-30 Hasan directed creating a new account and starting it, replacing paid tools with Muse in the workflow while keeping that mention out of the bio, using Canva for a brand for each channel and automating everything, playing with colours to differentiate channels, and using Google Drive as storage for media and bank with always allow on Drive. The new account then sat under appeal with the profile invisible and unusable, a later check was blocked when the saved login was rejected, and he corrected Muse to check the mailbox it already had access to. Skill search found social publishing and faceless reel skills but nothing covering per channel brand, Drive storage and account state together, so this skill codifies the launch method.
+  review_after: 2027-01-13T00:00:00+00:00
+  needs_review: false
+  reviewed_at: 2026-12-31T00:00:00+00:00
+  run_id: sirun_studio_channel_brand_launch_20261230

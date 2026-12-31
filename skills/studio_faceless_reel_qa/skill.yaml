@@ -1,0 +1,41 @@
+name: studio_faceless_reel_qa
+title: Studio Faceless Reel QA
+description: Make and check Studio faceless explainer reels for walkthrough motion, language match, audio frame sync, guide funnel delivery and approval before posting.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:3b11ddd3-3c61-4fcb-806d-dce80023641f
+  - message:d02091d5-84fc-4f4d-95b7-10b52c811623
+  - message:c6e6e623-5429-4112-9690-cc67838e763e
+  - message:c5e8f695-a6ad-4776-bd74-46c70d56eca4
+  - message:5ddebdbf-f1b0-4732-8abf-da5f3d0c551b
+  - message:149d06d6-1eab-4961-8567-35bf36ad6acb
+  - message:bd3b6b3a-d162-48ed-b70c-6f91814ab4aa
+  - message:9e38b50f-62b9-439d-a449-d2f97c7ae35b
+  - message:a7aac7e0-c577-44aa-b5d5-0ff21b1fe59d
+  - message:14e8e3f7-6f13-4b83-8e61-ba8e6374dc73
+  - message:3b1b0629-8b7d-4c87-83d1-088c924822ba
+  - message:6a9b4484-c13d-4f35-af5f-49b47258511a
+  - message:ae573531-177a-4cdf-9b30-4148bd655dd4
+  - message:e7ad1d19-6ea6-4b19-a8f8-612b78c4571d
+  - message:9521a399-467e-4cf5-8c5a-4f9ccbf609b8
+  - message:3fa11ac5-68e4-4437-af42-aee95e611289
+  - message:c20d1927-21ba-4fd3-98f6-91fc7af809ff
+  - message:598d066d-e85f-4a7f-9935-eebaa34a48fb
+  - message:1cff9b6a-a323-4c54-bf07-b6ebbc2f5d31
+  - message:18db6e86-9316-4963-9696-b6156d38c52f
+  - message:1166db7d-ba3f-40ec-9edb-31fde375987e
+  - message:1809844a-aaa0-49f5-a110-601557afdd9b
+  - message:5753502b-3b30-4895-8982-d867428566fb
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In Studio reels in the window, every reel is a faceless explainer with a full walkthrough rather than a repetitive poster, voice and on screen text share one language, audio is synced to frames in the exported file, source and voice labels stay off the video, Hasan sees the cut first when he asks or picks edit first, any promised guide exists, and comments are monitored after posting, no cut carries overlapping frame UI or a generic script, branding is the HS logo with a small handle and no bottom caption, the promised guide funnel is tested end to end with the guide email received, the keyword plan fits the automation free plan limits, and flat engagement triggers distribution work and a recorded experiment alongside his set cadence rather than volume alone, and a short voice sample is approved before a full render on a new voice route, and comment checks cover Instagram and LinkedIn together with replies made accordingly.
+    window_days: 14
+  rationale: On 2026-12-28 Hasan rejected Instagram text image posts as not fitting and clearly generated slop, directed faceless videos with proper audio about AI tools and news, questioned source and voice labels on the reel, asked to see a promo video before posting with a step by step demo, then repeatedly picked edit first over a repetitive poster, asked for a full walkthrough, website matching look with no voice label, caught Hinglish content spoken in English, and approved two reels only with audio sync warnings, then asked for a more confident voice, the promised guide and comment monitoring. The public text gate covers wording only, so this skill codifies the reel craft and approval checks. On 2026-12-29 he said Instagram posts were getting no likes or comments and the video looked bad, asked to delete smartly, connect with the right audience and register for creator monetisation, caught overlapping frame UI and a garbage script, called a mock contact sheet still the same slop, then approved a cut with HS logo branding, a small handle, no bottom caption and a more confident clear voice. He also tested the setup guide and subscribe email himself and found no guide email arrived, directed tracking and timely link delivery for the website setup funnel, noted the automation tool is on a free plan, and directed documented experiments, so the skill now gates frame overlap and script quality, branding, end to end funnel delivery, free plan keyword limits, distribution on flat engagement and experiment verdicts. On 2026-12-30 Hasan told Muse to inspect a reel voice he did not like, then approved a short named voice sample, asked for comments on Instagram and LinkedIn posts and to respond accordingly, and asked to see Instagram analytics and insights for very low engagement plus creator portal signup. The skill now gates full renders on sample approval, checks both platforms together, and reads insights before changing format.
+  review_after: 2027-01-13T00:00:00+00:00
+  needs_review: false
+  reviewed_at: 2026-12-31T00:00:00+00:00
+  run_id: sirun_studio_faceless_reel_qa_20261229

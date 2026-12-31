@@ -1,0 +1,32 @@
+name: studio_public_text_qa
+title: Studio Public Text QA
+description: Run the final positioning and humanizer gate on every Studio public text, including comments and replies, before it is published or sent.
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:da41c61d-165b-4e8b-9753-3abfa4893029
+  - message:b518a201-ca86-4b58-b245-fed539c7a07f
+  - message:34683dc7-0b8e-4f59-aa29-aa988e7865b6
+  - message:76996067-13ac-4e96-b6ab-73e889b7c2ca
+  - message:91785012-e288-4c89-a3fd-a8b211b71f27
+  - message:aa0f75d9-e1f0-4a18-bcbe-1bab6f3afb80
+  - message:0d1e6760-ea21-42dd-9823-4303ee9fba2d
+  - message:06a06883-152f-4a8e-93cd-ed2af78045a9
+  - message:7b7ed722-1ff0-4b76-bdab-23f121a3dc5a
+  - message:c20d1927-21ba-4fd3-98f6-91fc7af809ff
+  - message:1434d6a6-fde4-4622-b96f-760ae04a60c2
+  - message:d964f533-663b-4ae2-9bb5-28ee772616e6
+  - message:2242fd8d-5750-4792-ae86-ccc5466ae99a
+  - message:fc7c4c97-1d5b-4ea5-a21a-d7ec3d45228c
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In Studio publishing in the window, no post, comment, reply, bio or caption goes out with freelancer wording, a price, an employer name, a London claim or Flutter-first positioning, every public text including comments shows a marketing and humanizer pass before sending, and no published item has to be deleted or replaced by Hasan for positioning or voice, and no rendered item carries literal encoding codes or a banned price or term left in titles, meta tags or structured data, and no other site, blog or post is copied onto his site or channels in a post or a scheduled sweep, with sources summarized, cited and linked and his own analysis added instead, and referral offers are presented value first as freebies and goodies with no ad or referral wording in the marketing copy while the required disclosure stays in the caption or platform flag and the promised freebie actually delivers, and a reference playbook is noted in detail and rebuilt with his own content only, tagline research follows a rejection instead of more weak variants, a bio carries no tool mention he banned, and an account choice stays scoped to its platform.
+    window_days: 14
+  rationale: On 2026-12-26, the Studio first day, a LinkedIn post went live calling Hasan a freelancer and he deleted it himself, he then flagged price mentions and ai slop posts and ordered the marketing skills and humanizer on everything, and later caught a LinkedIn comment sent without the humanizer and told Muse to update it and make a note of it. The unmanaged studio_content skill created that day covers plans and drafts but not comments, replies and other short public text, and it predates his same day pivot to more AI, less Flutter and FDE roles. This narrow skill is the final gate for every public text, whatever drafted it, and defers planning and drafting to studio_content and the marketing skills. On 2026-12-27 the gate held on visible copy, with no freelancer, price or employer catch from Hasan, but an Instagram caption rendered its hashtags as literal percent codes left as a caveat for him to fix in the app, and the site structured data still carried sprint and audit prices outside the visible copy check, so the gate now covers the whole published surface and the rendered encoding. On 2026-12-28 Hasan twice asked to copy other sites and big tech blogs onto his site for views, including through a scheduled sweep with the humanizer simplifying them, and was told each time that copying is not allowed and summarizing with citation is the route, so the gate now states that rule where a later publishing or sweep run will find it. On 2026-12-29 he directed adding all referrals as freebies and goodies with no ad or referral word mentioned when marketing, so the gate now frames those offers value first while keeping the disclosure a platform or the law requires and checking the freebie behind the copy delivers. On 2026-12-30 Hasan directed studying a reference site in detail, noting each thing in a markdown file and redoing his site on that structure with his mobile to AI journey and expertise, rejected tagline suggestions twice and told Muse to find options from the internet before choosing a professional line covering all pillars, directed replacing paid tools with Muse while keeping that mention out of a new page bio, and scoped an account choice to one platform only. The gate now carries playbook structure without copying, researched taglines, bio tool bans and per platform account scope.
+  review_after: 2027-01-13T00:00:00+00:00
+  needs_review: false
+  reviewed_at: 2026-12-31T00:00:00+00:00
+  run_id: sirun_studio_public_text_qa_20261227
